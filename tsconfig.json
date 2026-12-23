@@ -1,20 +1,14 @@
 {
-	"version": "2.0.0",
 	"compilerOptions": {
-		"target": "es5",
-		"module": "commonjs",
-		"moduleResolution": "node",
+		"target": "ES2022",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
 		"noImplicitAny": false,
-		"removeComments": false,
-		"emitDecoratorMetadata": true,
-		"experimentalDecorators": true,
-		"sourceMap": true,
-		"outDir": "dist",
-		"allowJs": true,
-		// "strict": true,
 		"strictNullChecks": true,
+		"sourceMap": true,
+		"skipLibCheck": true
 	},
-	"exclude": [
-		"node_modules"
+	"include": [
+		"src/**/*.ts"
 	]
 }
