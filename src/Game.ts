@@ -5,8 +5,8 @@ import Config from './config';
 
 export class Game {
 	protected game: Phaser.Game;
-	protected logo: Phaser.Sprite;
-	protected cursors: Phaser.CursorKeys;
+	protected logo!: Phaser.Sprite;
+	protected cursors!: Phaser.CursorKeys;
 
 	constructor() {
 		this.game = new Phaser.Game(Config.width, Config.height, Phaser.AUTO, "content", this);
